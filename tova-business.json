@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-05T23:47:40.405Z",
+  "slug": "alphamotel",
+  "name": "Alpha Motel",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Motels, hotels & B&Bs",
+    "niche": "motels, hotels & b&bs",
+    "group": "Food & hospitality"
+  },
+  "contact": {
+    "phone": "+6433434118",
+    "email": "info@alphamotel.co.nz",
+    "address": "338 Blenheim Rd, Christchurch"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/1480098748922791"
+  },
+  "about": {
+    "overview": "Alpha Motel is a luxury apartment complex opened on October 06, 2008. Created by award-winning Stanley Joblin Allfrey Architects with the most discerning guest in mind. At the Alpha we provide the perfect mix of comfort and style. A sumptuous decor of deep charcoal and sandstone tones, designer furnishings and luxurious bedding has been chosen with your ultimate comfort in mind.",
+    "tagline": "Accommodation Upper Riccarton Christchurch - Alpha Motel - Home",
+    "services": [
+      "Christchurch Canterbury",
+      "Alpha Motel",
+      "Call 03 3434 118 0508 888 810",
+      "Instant Booking",
+      "Convenient Location",
+      "Find Us"
+    ]
+  },
+  "before": {
+    "url": "https://www.alphamotel.co.nz",
+    "domain": "alphamotel.co.nz",
+    "finalUrl": "https://www.alphamotel.co.nz/",
+    "title": "Accommodation Upper Riccarton Christchurch - Alpha Motel - Home",
+    "pages": 16,
+    "score": 45,
+    "assessedAt": "2026-12-05T11:41:50.614Z",
+    "issues": [
+      {
+        "id": "no-viewport",
+        "title": "Not mobile-friendly",
+        "evidence": "The page has no responsive viewport tag, so phones show a shrunken desktop layout."
+      },
+      {
+        "id": "stale-copyright",
+        "title": "Looks out of date",
+        "evidence": "Footer copyright reads 2015, 11 years ago."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/alpha-motel/",
+    "repoUrl": "https://github.com/tova-studio/alpha-motel",
+    "generator": "claude",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-05T23:47:40.405Z"
+  }
+}
